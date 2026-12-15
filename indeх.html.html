@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QIRIM SOFRASI — Ресторан кримськотатарської кухні | Київ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+:root {
+    --bg-main: #FAF7F2;
+    --bg-card: #FFFFFF;
+    --bg-dark: #142B2B;
+    --bg-dark-accent: #1D3B3B;
+    --primary: #B5432A;      /* Теракотовий / шафраново-цегляний */
+    --primary-hover: #96341E;
+    --gold: #C59B48;         /* Кримське золото / латунь */
+    --gold-light: #E6CFA0;
+    --text-main: #1F2421;
+    --text-muted: #5C635E;
+    --border: #E6DFD3;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --shadow-sm: 0 4px 14px rgba(20, 43, 43, 0.05);
+    --shadow-md: 0 12px 30px rgba(20, 43, 43, 0.09);
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 78px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--bg-dark);
+}
+
+.logo-ornament {
+    font-size: 28px;
+    color: var(--primary);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+}
+
+.logo-title.light {
+    color: #fff;
+}
+
+.logo-sub {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-muted);
+}
+
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.cart-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--bg-dark);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.cart-btn:hover {
+    background: var(--primary);
+    transform: translateY(-1px);
+}
+
+.cart-badge {
+    background: var(--gold);
+    color: var(--bg-dark);
+    font-weight: 700;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+
+.mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.mobile-menu-btn span {
+    width: 24px;
+    height: 2px;
+    background: var(--bg-dark);
+    display: block;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.25s ease;
+    font-family: var(--font-sans);
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(181, 67, 42, 0.25);
+}
+
+.btn-outline {
+    border-color: var(--bg-dark);
+    color: var(--bg-dark);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--bg-dark);
+    color: #fff;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--bg-dark);
+    font-weight: 700;
+}
+
+.btn-gold:hover {
+    background: var(--gold-light);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    padding: 72px 0 88px;
+    background: linear-gradient(135deg, #FAF7F2 0%, #F2EBE0 100%);
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.badge-pill {
+    display: inline-block;
+    background: rgba(197, 155, 72, 0.18);
+    color: #85611D;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(197, 155, 72, 0.4);
+}
+
+.hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(38px, 5vw, 56px);
+    line-height: 1.12;
+    color: var(--bg-dark);
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    font-size: 17px;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    max-width: 560px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 44px;
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-num {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--bg-dark);
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.stat-divider {
+    width: 1px;
+    height: 32px;
+    background: var(--border);
+}
+
+/* Hero Visual Card */
+.hero-card-main {
+    background: var(--bg-dark);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    color: #fff;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    border: 1px solid rgba(197, 155, 72, 0.3);
+}
+
+.ornament-frame {
+    text-align: center;
+    padding: 24px 16px;
+    border: 1px dashed rgba(197, 155, 72, 0.45);
+    border-radius: var(--radius-md);
+    margin-bottom: 24px;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.tamga-svg {
+    width: 88px;
+    height: 88px;
+    margin-bottom: 12px;
+}
+
+.hero-quote {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--gold-light);
+}
+
+.hero-quote-trans {
+    font-size: 13px;
+    color: #B8C4C4;
+}
+
+.hero-dish-preview {
+    background: #fff;
+    color: var(--text-main);
+    padding: 20px;
+    border-radius: var(--radius-md);
+}
+
+.dish-preview-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.hero-dish-preview h3 {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.hero-dish-preview p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.dish-preview-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dish-preview-footer .price {
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--bg-dark);
+}
+
+.btn-small-add {
+    background: var(--bg-dark);
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-small-add:hover {
+    background: var(--primary);
+}
+
+/* Sections Common */
+.section {
+    padding: 84px 0;
+}
+
+.section-subtitle {
+    display: inline-block;
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+}
+
+.section-subtitle.light {
+    color: var(--gold-light);
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(32px, 4vw, 44px);
+    color: var(--bg-dark);
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.section-title.light {
+    color: #fff;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 44px;
+}
+
+.section-desc {
+    color: var(--text-muted);
+    font-size: 16px;
+}
+
+/* About Section */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 52px;
+    align-items: center;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: var(--bg-card);
+    padding: 24px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+}
+
+.feature-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: var(--bg-dark);
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.about-text p {
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+/* Menu Section */
+.menu {
+    background: #F4EFE6;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.menu-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 36px;
+}
+
+.category-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tab-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.tab-btn.active {
+    background: var(--bg-dark);
+    color: #fff;
+    border-color: var(--bg-dark);
+}
+
+.search-box {
+    position: relative;
+    min-width: 270px;
+}
+
+.search-box svg {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.search-box input {
+    width: 100%;
+    padding: 11px 16px 11px 40px;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: var(--primary);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.menu-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.menu-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 14px;
+}
+
+.dish-emoji {
+    font-size: 36px;
+    background: var(--bg-main);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+.dish-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(197, 155, 72, 0.18);
+    color: #7D5B18;
+}
+
+.menu-card h3 {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: var(--bg-dark);
+    margin-bottom: 4px;
+}
+
+.dish-crimean-name {
+    display: block;
+    font-size: 12px;
+    font-style: italic;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+.menu-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+}
+
+.dish-price-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.dish-price {
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--bg-dark);
+}
+
+.dish-weight {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.add-to-cart-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-to-cart-btn:hover {
+    background: var(--primary-hover);
+}
+
+/* Reservation Section */
+.reservation-box {
+    background: var(--bg-dark);
+    border-radius: var(--radius-lg);
+    padding: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    color: #fff;
+    box-shadow: var(--shadow-md);
+}
+
+.reservation-info p {
+    color: #CBD5D5;
+    margin-bottom: 24px;
+}
+
+.reservation-perks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--gold-light);
+    font-size: 14px;
+}
+
+.reservation-form {
+    background: var(--bg-dark-accent);
+    padding: 32px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #E2E8E8;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff;
+    font-family: var(--font-sans);
+    font-size: 14px;
+}
+
+.form-group select option {
+    background: var(--bg-dark);
+    color: #fff;
+}
+
+.form-feedback {
+    margin-top: 14px;
+    font-size: 14px;
+    color: var(--gold-light);
+    text-align: center;
+}
+
+/* Contacts Section */
+.contacts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.contact-item h4 {
+    font-size: 16px;
+    color: var(--bg-dark);
+    margin-bottom: 2px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.contact-item a:hover {
+    color: var(--primary);
+}
+
+.map-card {
+    background: #E9E2D5;
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    border: 1px solid var(--border);
+}
+
+.map-placeholder {
+    background: linear-gradient(135deg, #1D3B3B 0%, #142B2B 100%);
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 48px 24px;
+    text-align: center;
+    position: relative;
+}
+
+.map-pin {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.map-placeholder h3 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    color: var(--gold-light);
+    margin-bottom: 6px;
+}
+
+.map-note {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #D4DFDF;
+}
+
+/* Footer */
+.footer {
+    background: #0F2020;
+    color: #B8C4C4;
+    padding: 60px 0 30px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand p {
+    margin-top: 14px;
+    font-size: 14px;
+    max-width: 340px;
+}
+
+.footer h4 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-nav a,
+.footer-info a {
+    color: #B8C4C4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.footer-nav a:hover,
+.footer-info a:hover {
+    color: var(--gold-light);
+}
+
+.footer-info p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    padding-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+}
+
+.developer-credit strong {
+    color: var(--gold-light);
+}
+
+.developer-credit a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Cart Drawer */
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 32, 32, 0.6);
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s;
+}
+
+.cart-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -440px;
+    width: 100%;
+    max-width: 420px;
+    height: 100vh;
+    background: var(--bg-card);
+    z-index: 210;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+    transition: right 0.3s ease;
+}
+
+.cart-drawer.open {
+    right: 0;
+}
+
+.cart-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-header h3 {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    color: var(--bg-dark);
+}
+
+.close-cart-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.cart-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 24px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 48px 16px;
+    color: var(--text-muted);
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-item-info h4 {
+    font-size: 15px;
+    color: var(--bg-dark);
+}
+
+.cart-item-info span {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--bg-main);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cart-footer {
+    padding: 20px 24px;
+    border-top: 1px solid var(--border);
+    background: var(--bg-main);
+}
+
+.order-type-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.type-btn {
+    padding: 8px;
+    border: 1px solid var(--border);
+    background: #fff;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.type-btn.active {
+    background: var(--bg-dark);
+    color: #fff;
+    border-color: var(--bg-dark);
+}
+
+.cart-summary {
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.summary-row.total {
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--bg-dark);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+}
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-sans);
+    font-size: 13px;
+}
+
+/* Modal Receipt */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 32, 32, 0.72);
+    z-index: 300;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-overlay.open {
+    display: flex;
+}
+
+.modal-card {
+    background: #fff;
+    max-width: 480px;
+    width: 100%;
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+.receipt-icon {
+    width: 56px;
+    height: 56px;
+    background: #1E7E48;
+    color: #fff;
+    font-size: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.receipt-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.receipt-paper {
+    background: var(--bg-main);
+    border: 1px dashed #BDB3A2;
+    border-radius: var(--radius-md);
+    padding: 18px;
+    text-align: left;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.receipt-paper p {
+    margin-bottom: 6px;
+}
+
+.receipt-items {
+    margin: 12px 0;
+    padding: 10px 0;
+    border-top: 1px dashed #BDB3A2;
+    border-bottom: 1px dashed #BDB3A2;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--bg-dark);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    z-index: 400;
+    transition: transform 0.3s ease;
+    box-shadow: var(--shadow-md);
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .hero-grid,
+    .about-grid,
+    .reservation-box,
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: var(--bg-main);
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        gap: 16px;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .about-cards,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .reservation-box {
+        padding: 28px 20px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-ornament">❖</span>
+                <div class="logo-text">
+                    <span class="logo-title">QIRIM SOFRASI</span>
+                    <span class="logo-sub">Кримськотатарська кухня</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#about" class="nav-link">Про заклад</a>
+                <a href="#menu" class="nav-link">Електронне меню</a>
+                <a href="#reservation" class="nav-link">Бронювання</a>
+                <a href="#contacts" class="nav-link">Контакти</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Відкрити кошик">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-btn-text">Замовлення</span>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-pattern"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">Золоті ворота • вул. Рейтарська</div>
+                <h1 class="hero-title">Справжня гостинність та смак сонячного Криму в серці Києва</h1>
+                <p class="hero-desc">
+                    Хрусткі чебуреки з печі, ароматний сарма, соковитий янтик та кава на гарячому піску. Готуємо за родинними рецептами Qırım, зберігаючи тепло кожної трапези.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Переглянути меню</a>
+                    <a href="#reservation" class="btn btn-outline">Забронювати столик</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">10:00 – 22:00</span>
+                        <span class="stat-label">Щодня без вихідних</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">35–45 хв</span>
+                        <span class="stat-label">Доставка по центру Києва</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">100% Халяль</span>
+                        <span class="stat-label">Добірне фермерське м'ясо</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-main">
+                    <div class="ornament-frame">
+                        <svg class="tamga-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="56" stroke="#C59B48" stroke-width="1.5" stroke-dasharray="4 4"/>
+                            <circle cx="60" cy="60" r="46" stroke="#C59B48" stroke-width="1"/>
+                            <path d="M32 42H88M60 42V86M42 42V64C42 70 48 74 60 74C72 74 78 70 78 64V42" stroke="#C59B48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="60" cy="30" r="3" fill="#C59B48"/>
+                        </svg>
+                        <p class="hero-quote">«Evge kelgen — devlet kelgen»</p>
+                        <span class="hero-quote-trans">Гість у дім — щастя в дім</span>
+                    </div>
+                    <div class="hero-dish-preview">
+                        <div class="dish-preview-badge">Хіт закладу</div>
+                        <h3>Чебурек «Бахчисарайський»</h3>
+                        <p>Тонке заварне тісто, соковита рубана баранина, кінза та спеції</p>
+                        <div class="dish-preview-footer">
+                            <span class="price">165 ₴</span>
+                            <button class="btn-small-add" onclick="quickAdd(1)">+ Додати</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-cards">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔥</div>
+                        <h3>Живий вогонь та садж</h3>
+                        <p>Готуємо янтики на сухій чавунній сковороді, а м'ясні страви — на відкритому мангалі.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">☕</div>
+                        <h3>Кава на піску</h3>
+                        <p>Свіжомелена арабіка, зварена у мідній джезві з кардамоном до кримської пахлави.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>Автентичні спеції</h3>
+                        <p>Зіра, сумах, барбарис та гірський чабрець для глибокого аромату кожної страви.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🥟</div>
+                        <h3>Ручна ліпка</h3>
+                        <p>Мініатюрні манти та юфак-аш ліпляться вручну щоранку перед відкриттям ресторану.</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-subtitle">Наша філософія</span>
+                    <h2 class="section-title">Більше ніж ресторан — це жива історія за одним столом</h2>
+                    <p>
+                        <strong>QIRIM SOFRASI</strong> (у перекладі з кримськотатарської — <em>«Кримський стіл»</em>) відкрив свої двері на затишній вулиці Рейтарській біля Золотих воріт. Ми поєднали багатовікові кулінарні традиції Криму з сучасною подачею та бездоганним сервісом.
+                    </p>
+                    <p>
+                        Наш ціновий сегмент — доступний casual-dining: ви можете завітати на швидкий обід із гарячими чебуреками та айраном або влаштувати неспішну родинну вечерю з пловом та східними солодощами.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Electronic Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Електронне меню</span>
+                <h2 class="section-title">Обирайте улюблені страви онлайн</h2>
+                <p class="section-desc">Додавайте страви до кошика для замовлення доставки або самовивозу з вул. Рейтарської</p>
+            </div>
+
+            <!-- Menu Controls: Search & Filters -->
+            <div class="menu-controls">
+                <div class="category-tabs" id="category-tabs">
+                    <button class="tab-btn active" data-category="all">Усі страви</button>
+                    <button class="tab-btn" data-category="chebureks">Чебуреки та Янтики</button>
+                    <button class="tab-btn" data-category="mains">Гарячі страви</button>
+                    <button class="tab-btn" data-category="soups">Перші страви</button>
+                    <button class="tab-btn" data-category="desserts">Десерти</button>
+                    <button class="tab-btn" data-category="drinks">Напої</button>
+                </div>
+                <div class="search-box">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="text" id="menu-search" placeholder="Пошук страви або інгредієнта...">
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Items rendered dynamically by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Section -->
+    <section class="reservation section" id="reservation">
+        <div class="container">
+            <div class="reservation-box">
+                <div class="reservation-info">
+                    <span class="section-subtitle light">Гостинність без очікування</span>
+                    <h2 class="section-title light">Забронюйте столик у QIRIM SOFRASI</h2>
+                    <p>Плануєте вечерю з друзями чи діловий обід біля Золотих воріт? Залиште заявку, і ми підготуємо найкращий столик до вашого приходу.</p>
+                    <ul class="reservation-perks">
+                        <li>✓ Затишна зала з національним орнаментом Орьнек</li>
+                        <li>✓ Комплімент від шефа для іменинників</li>
+                        <li>✓ Можливість попереднього замовлення страв на конкретний час</li>
+                    </ul>
+                </div>
+                <form class="reservation-form" id="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-name">Ваше ім'я *</label>
+                            <input type="text" id="res-name" required placeholder="Наприклад, Олена">
+                        </div>
+                        <div class="form-group">
+                            <label for="res-phone">Телефон *</label>
+                            <input type="tel" id="res-phone" required placeholder="+38 (0__) ___-__-__">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-date">Дата візиту *</label>
+                            <input type="date" id="res-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-time">Час (10:00 – 21:30) *</label>
+                            <input type="time" id="res-time" min="10:00" max="21:30" value="19:00" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-guests">Кількість гостей</label>
+                        <select id="res-guests">
+                            <option value="2">2 гостя</option>
+                            <option value="3">3 гостя</option>
+                            <option value="4" selected>4 гостя</option>
+                            <option value="6">6 гостей</option>
+                            <option value="8+">Більше 8 гостей (банкет)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Підтвердити бронювання</button>
+                    <div class="form-feedback" id="res-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts section" id="contacts">
+        <div class="container">
+            <div class="contacts-grid">
+                <div class="contact-details">
+                    <span class="section-subtitle">Як нас знайти</span>
+                    <h2 class="section-title">Чекаємо в гості щодня</h2>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Адреса ресторану</h4>
+                                <p>м. Київ, ст. м. Золоті ворота, вул. Рейтарська</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div>
+                                <h4>Графік роботи</h4>
+                                <p>Щодня з 10:00 до 22:00 (без вихідних)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Телефон для замовлень та бронювання</h4>
+                                <p><a href="tel:+380675428910">+38 (067) 542-89-10</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-placeholder">
+                        <div class="map-pin">
+                            <span class="pin-pulse"></span>
+                            <span class="pin-dot">📍</span>
+                        </div>
+                        <h3>QIRIM SOFRASI</h3>
+                        <p>вул. Рейтарська (Золоті ворота), Київ</p>
+                        <span class="map-note">3 хвилини пішки від виходу зі станції метро «Золоті ворота»</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-title light">❖ QIRIM SOFRASI</span>
+                    <p>Автентична кримськотатарська кухня у самому серці Києва. Готуємо з любов'ю до традицій.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Навігація</h4>
+                    <a href="#about">Про заклад</a>
+                    <a href="#menu">Електронне меню</a>
+                    <a href="#reservation">Бронювання столика</a>
+                    <a href="#contacts">Контакти</a>
+                </div>
+                <div class="footer-info">
+                    <h4>Контакти закладу</h4>
+                    <p>м. Київ, Золоті ворота, вул. Рейтарська</p>
+                    <p>Щодня: 10:00 – 22:00</p>
+                    <p>Тел.: <a href="tel:+380675428910">+38 (067) 542-89-10</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 QIRIM SOFRASI. Всі права захищено.</p>
+                <p class="developer-credit">
+                    Розробка сайту: <strong>© Колісніченко Вероніка, 2026</strong> • 
+                    <a href="mailto:nica.nine9@gmail.com">nica.nine9@gmail.com</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slide-over Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Ваше замовлення</h3>
+            <button class="close-cart-btn" id="close-cart-btn" aria-label="Закрити кошик">&times;</button>
+        </div>
+
+        <div class="cart-body" id="cart-body">
+            <!-- Cart items or empty state rendered via JS -->
+        </div>
+
+        <div class="cart-footer" id="cart-footer">
+            <div class="order-type-switch">
+                <button type="button" class="type-btn active" data-type="delivery">Доставка (50 ₴)</button>
+                <button type="button" class="type-btn" data-type="pickup">Самовивіз (0 ₴)</button>
+            </div>
+
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Сума страв:</span>
+                    <span id="subtotal-price">0 ₴</span>
+                </div>
+                <div class="summary-row" id="delivery-row">
+                    <span>Доставка по Києву:</span>
+                    <span id="delivery-price">50 ₴</span>
+                </div>
+                <div class="summary-row total">
+                    <span>До сплати:</span>
+                    <span id="total-price">0 ₴</span>
+                </div>
+            </div>
+
+            <form id="checkout-form" class="checkout-form">
+                <input type="text" id="cust-name" placeholder="Ваше ім'я *" required>
+                <input type="tel" id="cust-phone" placeholder="Ваш телефон *" required>
+                <input type="text" id="cust-address" placeholder="Адреса доставки (вулиця, будинок, кв.) *" required>
+                <textarea id="cust-comment" rows="2" placeholder="Коментар до замовлення (кількість приборів, без цибулі тощо)"></textarea>
+                <button type="submit" class="btn btn-primary btn-full">Оформити замовлення</button>
+            </form>
+        </div>
+    </aside>
+
+    <!-- Order Receipt Modal (Variant B: Instant confirmation & receipt) -->
+    <div class="modal-overlay" id="receipt-modal">
+        <div class="modal-card">
+            <div class="receipt-icon">✓</div>
+            <h3>Замовлення успішно прийнято!</h3>
+            <p class="receipt-subtitle">Дякуємо за вибір <strong>QIRIM SOFRASI</strong>. Кухня вже розпочала приготування.</p>
+            
+            <div class="receipt-paper" id="receipt-content">
+                <!-- Receipt details populated by JS -->
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn btn-outline" onclick="window.print()">Роздрукувати чек</button>
+                <button type="button" class="btn btn-primary" id="close-modal-btn">Чудово!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Страву додано до замовлення</div>
+
+    <script>
+// База даних меню ресторану QIRIM SOFRASI
+const menuData = [
+    {
+        id: 1,
+        name: "Чебурек «Бахчисарайський»",
+        crimean: "Çiberek",
+        category: "chebureks",
+        price: 165,
+        weight: "240 г",
+        emoji: "🥟",
+        tag: "Хіт продажів",
+        description: "Хрустке заварне тісто з соковитою рубаною бараниною, кримською цибулею, свіжою кінзою та зірою."
+    },
+    {
+        id: 2,
+        name: "Чебурек з яловичиною та томатами",
+        crimean: "Qıymalı Çiberek",
+        category: "chebureks",
+        price: 155,
+        weight: "240 г",
+        emoji: "🥟",
+        tag: "Класика",
+        description: "Традиційний чебурек із добірної яловичини, стиглих рожевих томатів та запашного чорного перцю."
+    },
+    {
+        id: 3,
+        name: "Янтик з сулугуні та зеленню",
+        crimean: "Yantıq",
+        category: "chebureks",
+        price: 145,
+        weight: "220 г",
+        emoji: "🫓",
+        tag: "Без олії",
+        description: "Випечений на сухій чавунній сковороді, змащений вершковим маслом, з тягучим сиром сулугуні та кропом."
+    },
+    {
+        id: 4,
+        name: "Янтик з телятиною та бринзою",
+        crimean: "Etli Yantıq",
+        category: "chebureks",
+        price: 160,
+        weight: "230 г",
+        emoji: "🫓",
+        tag: "Вибір шефа",
+        description: "Ніжне тісто, рум'яна скоринка без фритюру, соковита телятина та солона овеча бринза."
+    },
+    {
+        id: 5,
+        name: "Кримський плов з бараниною",
+        crimean: "Qırım Pilâvı",
+        category: "mains",
+        price: 275,
+        weight: "350 г",
+        emoji: "🍲",
+        tag: "Традиція",
+        description: "Розсипчастий рис девзіра, томлена баранина, солодка жовта морква, нут, барбарис та головка запеченого часнику."
+    },
+    {
+        id: 6,
+        name: "Сарма у виноградному листі",
+        crimean: "Sarma",
+        category: "mains",
+        price: 235,
+        weight: "280 г",
+        emoji: "🌿",
+        tag: "Ручна робота",
+        description: "Мініатюрні голубці з молодого виноградного листя з яловичиною, рисом та м'ятою. Подаються з часниковим мацоні."
+    },
+    {
+        id: 7,
+        name: "Манти по-кримськи",
+        crimean: "Mantı",
+        category: "mains",
+        price: 245,
+        weight: "300 г",
+        emoji: "🥟",
+        tag: "На пару",
+        description: "Великі парові манти з рубаним м'ясом баранини та гарбузом, заправлені сметанно-часниковим соусом та сумахом."
+    },
+    {
+        id: 8,
+        name: "Люля-кебаб на мангалі",
+        crimean: "Lüla Kebab",
+        category: "mains",
+        price: 290,
+        weight: "320 г",
+        emoji: "🍢",
+        tag: "З мангалу",
+        description: "Соковитий кебаб із рубаної яловичини та баранини на тонкому лаваші з маринованою цибулею та соусом сацебелі."
+    },
+    {
+        id: 9,
+        name: "Юфак-аш (кримські пельмені)",
+        crimean: "Ufaq Aş",
+        category: "soups",
+        price: 185,
+        weight: "350 мл",
+        emoji: "🥣",
+        tag: "Автентика",
+        description: "Наваристий прозорий бульйон із крихітними пельменями ручної ліпки, оцтовою заправкою та зеленню."
+    },
+    {
+        id: 10,
+        name: "Шурпа з молодої баранини",
+        crimean: "Şorba",
+        category: "soups",
+        price: 195,
+        weight: "380 мл",
+        emoji: "🍜",
+        tag: "На вогні",
+        description: "Насичений м'ясний суп із великими шматками баранини, картоплею, солодким перцем та кінзою."
+    },
+    {
+        id: 11,
+        name: "Кримська пахлава медова",
+        crimean: "Baqlava",
+        category: "desserts",
+        price: 135,
+        weight: "150 г",
+        emoji: "🍯",
+        tag: "До кави",
+        description: "Багатошарова хрустка випічка, просочена гірським кримським медом, з волоським горіхом."
+    },
+    {
+        id: 12,
+        name: "Шекер-кийик з мигдалем",
+        crimean: "Şeker Qıyıq",
+        category: "desserts",
+        price: 120,
+        weight: "140 г",
+        emoji: "🥮",
+        tag: "Десерт",
+        description: "Розсипчасті ромбики з пісочного тіста в цукровій пудрі з ароматом кардамону."
+    },
+    {
+        id: 13,
+        name: "Кава на піску по-кримськи",
+        crimean: "Qave",
+        category: "drinks",
+        price: 85,
+        weight: "120 мл",
+        emoji: "☕",
+        tag: "Ритуал",
+        description: "Свіжообсмажена арабіка дрібного помелу, зварена в мідній джезві на гарячому піску. Подається з рахат-лукумом."
+    },
+    {
+        id: 14,
+        name: "Домашній айран з зеленню",
+        crimean: "Ayran",
+        category: "drinks",
+        price: 75,
+        weight: "300 мл",
+        emoji: "🥛",
+        tag: "Освіжаючий",
+        description: "Охолоджений кисломолочний напій власного приготування з дрібно нарізаним кропом та дрібкою солі."
+    }
+];
+
+// Стан кошика та типу замовлення
+let cart = JSON.parse(localStorage.getItem("qirim_cart")) || [];
+let orderType = "delivery"; // 'delivery' або 'pickup'
+let currentCategory = "all";
+let searchQuery = "";
+
+// DOM елементи
+const menuGrid = document.getElementById("menu-grid");
+const categoryTabs = document.getElementById("category-tabs");
+const menuSearch = document.getElementById("menu-search");
+const cartCount = document.getElementById("cart-count");
+const cartDrawer = document.getElementById("cart-drawer");
+const cartOverlay = document.getElementById("cart-overlay");
+const cartBody = document.getElementById("cart-body");
+const cartFooter = document.getElementById("cart-footer");
+const subtotalEl = document.getElementById("subtotal-price");
+const deliveryEl = document.getElementById("delivery-price");
+const totalEl = document.getElementById("total-price");
+const custAddressInput = document.getElementById("cust-address");
+
+// Ініціалізація при завантаженні
+document.addEventListener("DOMContentLoaded", () => {
+    renderMenu();
+    updateCartUI();
+    setupDateInput();
+});
+
+// Встановлення сьогоднішньої дати для бронювання
+function setupDateInput() {
+    const dateInput = document.getElementById("res-date");
+    if (dateInput) {
+        const today = new Date().toISOString().split("T")[0];
+        dateInput.value = today;
+        dateInput.min = today;
+    }
+}
+
+// Рендер карток меню
+function renderMenu() {
+    const filtered = menuData.filter(item => {
+        const matchesCategory = currentCategory === "all" || item.category === currentCategory;
+        const matchesSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                              item.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                              item.crimean.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchesCategory && matchesSearch;
+    });
+
+    if (filtered.length === 0) {
+        menuGrid.innerHTML = `<p style="grid-column: 1/-1; text-align: center; color: #5C635E; padding: 40px 0;">На жаль, за вашим запитом страв не знайдено. Спробуйте змінити фільтр.</p>`;
+        return;
+    }
+
+    menuGrid.innerHTML = filtered.map(item => `
+        <article class="menu-card">
+            <div>
+                <div class="menu-card-top">
+                    <div class="dish-emoji">${item.emoji}</div>
+                    <span class="dish-tag">${item.tag}</span>
+                </div>
+                <h3>${item.name}</h3>
+                <span class="dish-crimean-name">${item.crimean}</span>
+                <p>${item.description}</p>
+            </div>
+            <div class="menu-card-footer">
+                <div class="dish-price-group">
+                    <span class="dish-price">${item.price} ₴</span>
+                    <span class="dish-weight">${item.weight}</span>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart(${item.id})">+ У кошик</button>
+            </div>
+        </article>
+    `).join("");
+}
+
+// Фільтрація за категоріями
+categoryTabs.addEventListener("click", (e) => {
+    if (e.target.classList.contains("tab-btn")) {
+        document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+        e.target.classList.add("active");
+        currentCategory = e.target.dataset.category;
+        renderMenu();
+    }
+});
+
+// Пошук по меню
+menuSearch.addEventListener("input", (e) => {
+    searchQuery = e.target.value.trim();
+    renderMenu();
+});
+
+// Додавання товару до кошика
+function addToCart(id) {
+    const dish = menuData.find(item => item.id === id);
+    if (!dish) return;
+
+    const existing = cart.find(item => item.id === id);
+    if (existing) {
+        existing.qty += 1;
+    } else {
+        cart.push({ ...dish, qty: 1 });
+    }
+
+    saveCart();
+    updateCartUI();
+    showToast(`«${dish.name}» додано до замовлення`);
+}
+
+function quickAdd(id) {
+    addToCart(id);
+}
+
+// Зміна кількості
+function changeQty(id, delta) {
+    const index = cart.findIndex(item => item.id === id);
+    if (index === -1) return;
+
+    cart[index].qty += delta;
+    if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+    }
+
+    saveCart();
+    updateCartUI();
+}
+
+function saveCart() {
+    localStorage.setItem("qirim_cart", JSON.stringify(cart));
+}
+
+// Оновлення інтерфейсу кошика
+function updateCartUI() {
+    const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+    cartCount.textContent = totalItems;
+
+    if (cart.length === 0) {
+        cartBody.innerHTML = `
+            <div class="empty-cart">
+                <p style="font-size: 42px; margin-bottom: 12px;">🥟</p>
+                <h4>Ваш кошик порожній</h4>
+                <p style="font-size: 14px; margin-top: 6px;">Оберіть гарячі чебуреки, плов або каву на піску з нашого меню.</p>
+            </div>
+        `;
+        cartFooter.style.display = "none";
+        return;
+    }
+
+    cartFooter.style.display = "block";
+    cartBody.innerHTML = cart.map(item => `
+        <div class="cart-item">
+            <div class="cart-item-info">
+                <h4>${item.name}</h4>
+                <span>${item.price} ₴ × ${item.qty} = <strong>${item.price * item.qty} ₴</strong></span>
+            </div>
+            <div class="qty-controls">
+                <button class="qty-btn" onclick="changeQty(${item.id}, -1)">−</button>
+                <span>${item.qty}</span>
+                <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+            </div>
+        </div>
+    `).join("");
+
+    const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const deliveryCost = orderType === "delivery" ? 50 : 0;
+    const total = subtotal + deliveryCost;
+
+    subtotalEl.textContent = `${subtotal} ₴`;
+    deliveryEl.textContent = `${deliveryCost} ₴`;
+    totalEl.textContent = `${total} ₴`;
+}
+
+// Перемикач Доставка / Самовивіз
+document.querySelectorAll(".type-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        document.querySelectorAll(".type-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        orderType = btn.dataset.type;
+
+        if (orderType === "pickup") {
+            custAddressInput.style.display = "none";
+            custAddressInput.required = false;
+        } else {
+            custAddressInput.style.display = "block";
+            custAddressInput.required = true;
+        }
+        updateCartUI();
+    });
+});
+
+// Відкриття / закриття кошика
+document.getElementById("open-cart-btn").addEventListener("click", () => {
+    cartDrawer.classList.add("open");
+    cartOverlay.classList.add("open");
+});
+
+function closeCart() {
+    cartDrawer.classList.remove("open");
+    cartOverlay.classList.remove("open");
+}
+
+document.getElementById("close-cart-btn").addEventListener("click", closeCart);
+cartOverlay.addEventListener("click", closeCart);
+
+// Оформлення замовлення (Варіант Б: миттєве підтвердження та електронний чек)
+document.getElementById("checkout-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (cart.length === 0) return;
+
+    const name = document.getElementById("cust-name").value.trim();
+    const phone = document.getElementById("cust-phone").value.trim();
+    const address = orderType === "delivery"
+        ? document.getElementById("cust-address").value.trim()
+        : "Самовивіз: м. Київ, Золоті ворота, вул. Рейтарська";
+    const comment = document.getElementById("cust-comment").value.trim();
+
+    const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const deliveryCost = orderType === "delivery" ? 50 : 0;
+    const total = subtotal + deliveryCost;
+    const orderNumber = Math.floor(1000 + Math.random() * 9000);
+    const now = new Date().toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" });
+
+    const itemsHtml = cart.map(item =>
+        `<div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span>${item.name} × ${item.qty}</span>
+            <span>${item.price * item.qty} ₴</span>
+        </div>`
+    ).join("");
+
+    document.getElementById("receipt-content").innerHTML = `
+        <p><strong>Чек замовлення №${orderNumber}</strong> • Час: ${now}</p>
+        <p><strong>Клієнт:</strong> ${name} (${phone})</p>
+        <p><strong>Отримання:</strong> ${address}</p>
+        ${comment ? `<p><strong>Коментар:</strong> ${comment}</p>` : ""}
+        <div class="receipt-items">
+            ${itemsHtml}
+            ${deliveryCost > 0 ? `<div style="display:flex; justify-content:space-between; color:#5C635E;"><span>Доставка</span><span>${deliveryCost} ₴</span></div>` : ""}
+        </div>
+        <p style="font-size:16px; margin-top:8px;"><strong>Разом до сплати: ${total} ₴</strong></p>
+    `;
+
+    // Очищення кошика після оформлення
+    cart = [];
+    saveCart();
+    updateCartUI();
+    closeCart();
+    e.target.reset();
+
+    // Відкриття модального вікна з чеком
+    document.getElementById("receipt-modal").classList.add("open");
+});
+
+document.getElementById("close-modal-btn").addEventListener("click", () => {
+    document.getElementById("receipt-modal").classList.remove("open");
+});
+
+// Форма бронювання столика
+document.getElementById("reservation-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = document.getElementById("res-name").value.trim();
+    const date = document.getElementById("res-date").value;
+    const time = document.getElementById("res-time").value;
+    const guests = document.getElementById("res-guests").value;
+
+    const feedback = document.getElementById("res-feedback");
+    feedback.innerHTML = `✓ Дякуємо, <strong>${name}</strong>! Столик на <strong>${guests}</strong> заброньовано на <strong>${date} о ${time}</strong>. Чекаємо на вул. Рейтарській!`;
+    e.target.reset();
+    setupDateInput();
+});
+
+// Мобільне меню
+document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+    document.getElementById("nav").classList.toggle("open");
+});
+
+// Спливаюче повідомлення
+function showToast(message) {
+    const toast = document.getElementById("toast");
+    toast.textContent = message;
+    toast.classList.add("show");
+    setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2500);
+}
+
+    </script>
+</body>
+</html>
